@@ -47,24 +47,18 @@ Ensure ffmpeg is installed and available in your system PATH.
 
 Run the backend:
 
-bash
-Copy code
+
 python app.py
 The backend will start on:
-
-cpp
-Copy code
 http://127.0.0.1:5000
+
 Frontend Setup
-bash
-Copy code
+
 cd frontend
 npm install
 npm start
 The frontend will run on:
 
-arduino
-Copy code
 http://localhost:3000
 🧠 How the System Works
 User uploads an audio file (MP3 / WAV / M4A)
@@ -73,7 +67,7 @@ Audio is converted to 16kHz mono WAV using pydub + ffmpeg
 
 Whisper generates a text transcript
 
-Transcript is stored in SQLite
+The transcript is stored in SQLite
 
 HuggingFace BART/T5 generates a concise summary
 
