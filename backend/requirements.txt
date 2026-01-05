@@ -1,0 +1,8 @@
+flask
+flask-cors
+python-dotenv
+openai-whisper
+torch
+transformers
+sentencepiece
+pydub
